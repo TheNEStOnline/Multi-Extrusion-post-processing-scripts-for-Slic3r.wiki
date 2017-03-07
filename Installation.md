@@ -7,7 +7,7 @@ I suggest only using one post-processing Script at a time.
 
 ### In the printer settings:
 1. Tick "Use relative E distances" in Printer Settings -> General
-
+3. The "Tool change G-code" you can leave this one empty if you have no special code.
 2. In Printer Settings -> Custom G-Code, add the following to the very end of your "End G-code" right after you own custom G-Code:
 ```
 ; end g-code
@@ -31,5 +31,3 @@ I suggest only using one post-processing Script at a time.
 ; ySplitLarstRetractionSpeed = 150
 ; ySplitUnRetractAfterToolChangeSpeed = 40
 ```
-
-4. The "Tool change G-code" you can leave this one empty if you have no special code.
