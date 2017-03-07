@@ -1,3 +1,6 @@
+### Perl:
+You need to install [Perl](https://www.perl.org/) if you do not have it already.
+
 ### Script location:
 Copy the scripts to a directory of your choice, note that directory.
 
