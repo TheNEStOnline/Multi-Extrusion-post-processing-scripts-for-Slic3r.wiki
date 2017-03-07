@@ -6,7 +6,7 @@ In order to get the scripts working properly, I suggest creating print and print
 
 ## Variables:
 
-### The script will read the variables from Slic3r in the end of the G-Code file.
+The script will read the variables from Slic3r in the end of the G-Code file.
 
 ```
 ; toolChangeRetractionLength = 120,120
