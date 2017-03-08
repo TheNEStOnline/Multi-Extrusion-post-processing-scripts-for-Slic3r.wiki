@@ -19,6 +19,7 @@ I suggest only using one post-processing Script at a time.
 ; forceToolChanges = false
 ;
 ; Implemented:
+; extrusionWidthMultiplier = 1
 ; toolChangeRetractionLength = 150,150
 ; useAutoPlacement = 1
 ; wipeTowerX = 20
