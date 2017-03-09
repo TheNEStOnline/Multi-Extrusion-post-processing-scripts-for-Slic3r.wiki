@@ -1,4 +1,4 @@
-## important:
+## Important:
 
 Warning if you are using z lift then do not set it at the same as layer hight or first layer hight.
 
