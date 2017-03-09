@@ -2,7 +2,7 @@
 
 Warning if you are using z lift then do not set it at the same as layer hight or first layer hight.
 
-In order to get the scripts working properly, I suggest creating print and printer settings in Slic3r exclusively for use with those scripts, and modifying these settings as described below.
+In order to get the scripts working properly, I suggest creating print and printer settings in Slic3r exclusively for use with this scripts, and modifying these settings as described below.
 
 ## Variables:
 
