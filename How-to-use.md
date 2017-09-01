@@ -10,7 +10,7 @@ The script will read the variables from Slic3r in the end of the G-Code file.
 ```
 ; extrusionWidthMultiplier = 1
 ```
-Multiply the extrusion width of the wipe tower by this muhch.
+Multiply the extrusion width of the wipe tower by this much.
 ```
 ; toolChangeRetractionLength = 120,120
 ```
@@ -28,7 +28,7 @@ Position of tower, ignored if auto placement is used.
 ```
 ; wipeTowerSize = 30
 ```
-Size of tower. Brim size will be taken form Slic3e
+Size of tower. Brim size will be taken from Slic3r
 
 ```
 ; wipeTowerInfillNoChange = 10
@@ -70,4 +70,4 @@ The last retract step will use toolChangeRetractionLength to detriment how much 
 ```
 ; ySplitUnRetractAfterToolChangeSpeed = 40
 ```
-Speed of insertion. I found if  it's done a bit slow there will be more force available to overcome small edges in the head or fittings.   
+Speed of insertion. I found if it's done a bit slow there will be more force available to overcome small edges in the head or fittings.   
