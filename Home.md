@@ -10,9 +10,9 @@ Useful post-processing scripts for Slic3r for adding wipe towers and other multi
 - Auto find the number of tool change per layer to determine the number of towers needed.
 - Detect layer change even with the wired layers when Slic3r is creating support material. (Tries to correct layer height when printing tower)
 - Only fill the tower if there is a tool change on that layer.
-- Manuel placement of tower.
+- Manual placement of tower.
 - Auto placement of tower according to size of print.
-- Imports settings form Slic3r for brim and other stuff needed so you don't need to add them.
+- Imports settings from Slic3r for brim and other stuff needed, so you don't need to add them.
 - Supports Z-lift. (If not the same as layer hight)
 - Uses the square around the tower to wipe after colour change.
 - It will create brim according to Slic3r settings.
